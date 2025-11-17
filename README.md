@@ -1,6 +1,6 @@
-# Solar Installations Analysis
+# Solar Adoption Analysis
 
-A small data analysis project exploring the relationship between socio-economic factors (SEIFA scores) and solar power adoption across Australian postcodes. This project uses publicly available datasets and analyses solar installation data from 2011 to 2025 to understand how socio-economic status influences residential solar adoption patterns.
+A small data analysis project exploring the relationship between socio-economic factors (SEIFA scores) and solar power adoption across Australian postcodes. This project uses publicly available datasets and analyses solar installation data from 2011 to 2025 to understand how affluence impacts residential investments into solar.
 
 ## Overview
 
@@ -185,5 +185,6 @@ Functions for:
 ## License
 
 This code is free to use in any way.
+
 
 
